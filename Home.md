@@ -3,5 +3,5 @@
 
 Welcome to the Enable wiki
 
-[Software Architecture and Rationale](Home)
-[Possible Improvements]
+* [Software Architecture and Rationale](Architecture-&-Rationale)
+* [Possible Improvements](Possible-Improvements)
