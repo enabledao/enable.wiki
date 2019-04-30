@@ -33,4 +33,4 @@ This required some custom logic, based off of openzeppelin's crowdsale contracts
 Bloom has solid design and UX, and uses metatransactions. We'll be using metatransactions for most blockchain actions as well, with web3 only required for write actions and integrated smoothly.
 
 # Architecture Diagram
-![Architecture Diagram](https://docs.google.com/uc?id=1G6sdnmmyVPFdixH0lWyvWWkznfxv-3-s)
+![Architecture Diagram](https://drive.google.com/open?id=1G6sdnmmyVPFdixH0lWyvWWkznfxv-3-s)
