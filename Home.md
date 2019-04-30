@@ -1,5 +1,5 @@
 
-Welcome to the Enable wiki!![11qeqpx4yMFArDBjOD2DcoCyEtK3J6zQm](https://docs.google.com/uc?id=11qeqpx4yMFArDBjOD2DcoCyEtK3J6zQm)
+Welcome to the Enable wiki!![Enable Logo](https://docs.google.com/uc?id=1G2QwMtnS4JcgCsN_OGaOQ8pt0D9sZ037)
 
 Software Architecture and Rationale
-Possible Improvments
+Possible Improvements
