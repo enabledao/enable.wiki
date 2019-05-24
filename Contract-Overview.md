@@ -1,4 +1,5 @@
 Step 1: The borrower creates a new **Crowdfund** contract via the **CrowdfundFactory**
+
 	* We require the factory because we need to keep track of loan params via an index (see below). We also may want to approve who can create loan requests (you need a Bloom ID, or w/e).
 	* In dharma, you only have 32 bytes to store loan params, and 108 of the 256 bits are taken up by collateral information, which I want to preserve as that logic is baked into the Collateralizer contract.
 	* The simple loan example encodes all it’s parameters in the 148 bits remaining.
