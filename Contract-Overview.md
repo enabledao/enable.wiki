@@ -1,3 +1,19 @@
+#### Basically there are some singleton contracts
+Ours:
+* StudentLoansTermContract
+* StudentLoansCrowdfundFactory
+* StudentLoansStorage
+
+Dharma (the ones that are directly called):
+* DebtKernel
+* RepaymentRouter
+
+#### And then, each loan is represented by:
+* StudentLoansCrowdfund instance
+* AgreementID in Dharma, which stores param pointer
+* Actual data in StudentLoanStorage
+
+
 #### Step 1: The borrower creates a new **Crowdfund** contract via the **CrowdfundFactory**
 * We require the factory because we need to keep track of loan params via an index (see below). We also may want to approve who can create loan requests (you need a Bloom ID, or w/e).
 
