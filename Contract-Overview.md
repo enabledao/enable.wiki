@@ -14,6 +14,8 @@ And then, each loan is represented by:
 * AgreementID in Dharma, which stores param pointer
 * Actual data in StudentLoanStorage
 
+[Diagram](https://drive.google.com/file/d/1U54sHhv3xVk7-CZ5dnR1l-UjgkhmGyRO/view?usp=sharing)
+
 ## Flow 
 #### Step 1: The borrower creates a new **Crowdfund** contract via the **CrowdfundFactory**
 * We require the factory because we need to keep track of loan params via an index (see below). We also may want to approve who can create loan requests (you need a Bloom ID, or w/e).
